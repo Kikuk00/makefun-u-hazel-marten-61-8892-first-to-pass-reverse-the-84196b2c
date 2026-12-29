@@ -18,17 +18,21 @@
 // 10,000,000 bytes finish far inside the time caps.
 const fs = require("node:fs");
 
+const LF = 0x0a; // the only byte that ends a line
+
 function reverseLines(buf) {
   const len = buf.length;
   if (len === 0) return Buffer.alloc(0);
 
-  const hasTrailingLf = buf[len - 1] === 0x0a;
+  const hasTrailingLf = buf[len - 1] === LF;
 
   // Offset of the first byte of every line. A line starts at 0 and
-  // right after each LF that is not the file's final byte.
+  // right after each LF that is not the file's final byte, so a
+  // trailing LF never invents an extra empty line, while an LF in
+  // the middle (even two in a row) always starts the next line.
   const starts = [0];
   for (let i = 0; i < len - 1; i++) {
-    if (buf[i] === 0x0a) starts.push(i + 1);
+    if (buf[i] === LF) starts.push(i + 1);
   }
 
   // The answer is the same length as the input, plus one LF when the
@@ -50,7 +54,7 @@ function reverseLines(buf) {
       buf.copy(out, pos, start, end);
       pos += end - start;
     }
-    out[pos++] = 0x0a;
+    out[pos++] = LF;
   }
   return out;
 }
