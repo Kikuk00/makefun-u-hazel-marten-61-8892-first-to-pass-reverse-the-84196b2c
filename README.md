@@ -1,8 +1,8 @@
 # One Buffer, Offsets Reversed: every byte kept, LF only
 
-![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c.svg)
-![rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/Kikuk00/makefun-u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/rank.svg)
-![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/Kikuk00/makefun-u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/reward.svg)
+[![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/Kikuk00/makefun-u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/Kikuk00/makefun-u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
 
 Entry for the make.fun bounty "First to pass: reverse the lines of a
 file": write the lines of the input file in reverse order, each with
